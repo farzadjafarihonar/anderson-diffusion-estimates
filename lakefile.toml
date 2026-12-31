@@ -9,4 +9,4 @@ rev = "v4.19.0"
 
 [[lean_lib]]
 name = "AndersonEstimates"
-roots = ["GraphTrace", "RowHS", "SweepRows", "BridgeNoise", "RejectionKernel", "BirthSlots", "CenterEndpoint", "TraceFlow", "Absorbing"]
+roots = ["GraphTrace", "RowHS", "SweepRows", "BridgeNoise", "RejectionKernel", "BirthSlots", "CenterEndpoint", "TraceFlow", "Absorbing", "Resonance", "Endgame"]

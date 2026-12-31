@@ -1,0 +1,58 @@
+{
+  "arithmetic": "exact rational real and imaginary parts",
+  "checks": 492,
+  "results": [
+    {
+      "leaves": 1,
+      "mode": 0,
+      "branch": "I"
+    },
+    {
+      "leaves": 1,
+      "mode": 1,
+      "branch": "I"
+    },
+    {
+      "leaves": 2,
+      "mode": 0,
+      "branch": "III",
+      "rank": 1
+    },
+    {
+      "leaves": 2,
+      "mode": 1,
+      "branch": "III",
+      "rank": 1
+    },
+    {
+      "leaves": 3,
+      "mode": 0,
+      "branch": "II",
+      "rank": 2
+    },
+    {
+      "leaves": 3,
+      "mode": 1,
+      "branch": "II",
+      "rank": 2
+    },
+    {
+      "leaves": 4,
+      "mode": 0,
+      "branch": "II",
+      "rank": 3
+    },
+    {
+      "leaves": 5,
+      "mode": 0,
+      "branch": "II",
+      "rank": 4
+    },
+    {
+      "leaves": 6,
+      "mode": 0,
+      "branch": "II",
+      "rank": 5
+    }
+  ]
+}

@@ -2,9 +2,18 @@
 
 **Farzad Jafarihonar** · Åbo Akademi University
 
-How much of a wave packet remains after restricting its energy to a fixed interval? How can one discard a numerical proposal without changing the random potential? Which moment bounds survive the elimination of interior vertices? These questions arise in [OpenPhysics-Bench Problem 51](https://openrsi.foundation/openrsi-physics/tasks/frontier-anderson-diffusion/).
+This repository contains partial results on [OpenPhysics-Bench Problem 51](https://openrsi.foundation/openrsi-physics/tasks/frontier-anderson-diffusion/). They do not prove long-time diffusion.
 
-This repository collects partial results. The long-time diffusion theorem remains open in this work.
+## Linear upper bound at every disorder strength
+
+For every fixed $`g > 0`$ and every bounded Lipschitz function $`\phi`$, the [analytical proof](linear-upper-bound.md) gives
+
+```math
+\mathbb{E}\sum_{x}|x|^{2}\,|\langle\delta_{x},e^{-iTH}\phi(H)\delta_{0}\rangle|^{2}\le C(g,\phi)\,T
+\qquad (T\ge2).
+```
+
+The Problem 51 page reports the weaker bound $`CT\exp(B\sqrt{\log 2T})`$. The result gives no lower bound and is consistent with localization. [Resonance.lean](Resonance.lean) and [Endgame.lean](Endgame.lean) check selected deterministic steps. The full theorem is not formalized. The numerical checks run with `node check.js` and `node resonance-check.js`.
 
 ## Local spectral mass
 
@@ -41,7 +50,7 @@ lake exe cache get
 lake build
 ```
 
-For an individual file, run `lake env lean GraphTrace.lean`. The nine Lean files are independent. Each includes `#print axioms` for selected conclusions. No external data or benchmark package is needed.
+For an individual file, run `lake env lean GraphTrace.lean`. The eleven Lean files are independent. Each includes `#print axioms` for selected conclusions. No external data or benchmark package is needed.
 
 ## Context and attribution
 
